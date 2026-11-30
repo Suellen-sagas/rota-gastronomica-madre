@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="description" content="Conheça a proposta de rota gastronômica da Madre Benvenuta em Florianópolis, explore os locais mapeados e monte seu passaporte digital.">
+        <meta name="theme-color" content="#303b20">
+        <link rel="icon" href="logo.png">
+        <title>Madre Benvenuta | Rota Gastronômica</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <a class="brand" href="#inicio"><img src="logo.png" alt="Rota Gastronômica"><span>madre.<small>ROTA GASTRONÔMICA</small></span></a>
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#rota">Experiências</a>
+                <a href="#mapa">A rota</a>
+                <a href="#passaporte">Passaporte</a>
+                <a href="#sobre">O projeto</a>
+            </nav>
+            <a class="outline" href="#mapa">Planeje sua visita ↗</a>
+        </header>
+        <main>
+            <section class="hero" id="inicio">
+                <div class="hero-copy">
+                    <div class="tag"><i></i> SANTA MÔNICA · FLORIANÓPOLIS, SC</div>
+                    <h1>Uma avenida.<br>Mil <em>sabores.</em></h1>
+                    <p>Descubra a Madre Benvenuta através da gastronomia, dos encontros e das histórias que dão vida ao comércio local.</p>
+                    <a class="button" href="#rota">Descobrir a rota <span>↗</span></a>
+                    <div class="hero-foot">PROJETO EMPREENDER COM PROPÓSITO · 2026/2 <span>↓</span></div>
+                </div>
+                <div class="hero-photo">
+                    <div class="photo-label">À mesa, a cidade<br><em>se encontra.</em><small>Imagem conceitual da proposta</small></div>
+                    <div class="stamp">SABORES<br>✳<br>DA MADRE</div>
+                </div>
+            </section>
+            <div class="highlights"><div><strong>12</strong><span>Pontos no mapa</span></div><div><strong>01</strong><span>Rota para explorar</span></div><div><strong>∞</strong><span>Novas experiências</span></div></div>
+            <div class="ribbon">GASTRONOMIA <b>✳</b> CULTURA <b>✳</b> ENCONTROS <b>✳</b> COMÉRCIO LOCAL</div>
+            <section class="section" id="rota">
+                <div class="intro">
+                    <div>
+                        <div class="tag">01 / EXPLORE</div>
+                        <h2>Seu próximo<br><em>encontro.</em></h2>
+                    </div>
+                    <p>Do primeiro brinde à última conversa, encontre o lugar ideal para criar novas memórias na Madre Benvenuta.</p>
+                </div>
+                <div class="filters">
+                    <button class="active" data-filter="todos">Todas as experiências</button>
+                    <button data-filter="bar">Bares e botecos</button>
+                    <button data-filter="acai">Açaí</button>
+                    <button data-filter="restaurante">Restaurantes</button>
+                </div>
+                <label class="search-label" for="busca">Encontre um estabelecimento</label>
+                <input id="busca" type="search" placeholder="Buscar pelo nome...">
+                <div class="cards" id="cards" aria-live="polite"></div>
+                <p class="note">Locais mapeados ou indicados na proposta, sem adesão comercial confirmada. Consulte horários diretamente com cada local.</p>
+            </section>
+            <section id="mapa" class="map">
+                <div>
+                    <div class="tag">02 / PELA CIDADE</div>
+                    <h2>Todos os caminhos<br>levam à <em>Madre.</em></h2>
+                    <p>Explore a avenida e descubra os sabores que fazem parte da identidade de Florianópolis.</p>
+                    <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Madre+Benvenuta+Florianopolis" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
+                </div>
+                <div class="route-map">
+                    <a href="mapa-oficial.png" target="_blank" rel="noopener">
+                        <img src="mapa-oficial.png" alt="Mapa de referência da rota gastronômica da Madre Benvenuta com 12 estabelecimentos numerados">
+                    </a>
+                    <small>Mapa de referência do projeto · Clique para ampliar. Os locais ainda dependem de validação.</small>
+                    <div class="route-stops">
+                        <span>01 · Boutique Prime Restaurante</span>
+                        <span>02 · Beit Al Zatar Restaurante Árabe</span>
+                        <span>03 · Dom Floripa</span>
+                        <span>04 · Seu Bragança</span>
+                        <span>05 · The Best Açaí</span>
+                        <span>06 · Boteco ORI</span>
+                        <span>07 · Mr. Hoppy</span>
+                        <span>08 · Dez 55 Bar</span>
+                        <span>09 · Afonso Burger</span>
+                        <span>10 · Restaurante Dubai</span>
+                        <span>11 · Forneria Catarina</span>
+                        <span>12 · Eatsy Restaurante Cafeteria</span>
+                    </div>
+                </div>
+            </section>
+            <section class="section passport" id="passaporte">
+                <div>
+                    <div class="tag">03 / COLECIONE EXPERIÊNCIAS</div>
+                    <h2>Seu passaporte<br><em>de sabores.</em></h2>
+                    <p>Marque os lugares que você conheceu e acompanhe sua jornada pela avenida.</p>
+                    <p class="note">Demonstração acadêmica. Registros pessoais neste navegador, sem validação comercial ou benefícios garantidos.</p>
+                </div>
+                <div class="passport-book">
+                    <div class="tag">PASSAPORTE DIGITAL · MADRE</div>
+                    <h3 id="progress-text">0 visitas registradas</h3>
+                    <progress id="progress" value="0" max="12"></progress>
+                    <div id="stamps" class="stamps"></div>
+                    <button id="reset" class="reset" type="button">Limpar registros</button>
+                </div>
+            </section>
+            <section class="section fieldwork">
+                <div class="field-photo"><img src="avenida.webp" alt="Registro da avenida durante a saída de campo"><img src="comercio.webp" alt="Comércio da avenida fotografado pela equipe"></div>
+                <div>
+                    <div class="tag">04 / UM NOVO OLHAR</div>
+                    <h2>Uma avenida.<br><em>Muitas possibilidades.</em></h2>
+                    <p>A proposta incentiva o passeio a pé, a valorização dos negócios locais e a convivência urbana.</p>
+                    <div class="principles"><div><strong>01 · Mobilidade</strong><p>Melhorias propostas na iluminação, travessias e circulação de pedestres.</p></div><div><strong>02 · Sustentabilidade</strong><p>Incentivo à separação e destinação adequada dos resíduos orgânicos.</p></div><div><strong>03 · Conexão</strong><p>Mapa digital e passaporte para estimular novas experiências.</p></div></div>
+                </div>
+            </section>
+            <section class="section about" id="sobre">
+                <img src="logo.png" alt="Logo oficial">
+                <div>
+                    <div class="tag">05 / EMPREENDER COM PROPÓSITO</div>
+                    <h2>Mais que <em>gastronomia.</em></h2>
+                    <p>Uma proposta acadêmica em desenvolvimento, sem implantação ou adesão comercial confirmada, que valoriza o comércio local, incentiva novas experiências e fortalece a conexão entre a comunidade e a avenida.</p>
+                    <details>
+                        <summary>Conheça a equipe do projeto</summary>
+                        <p>Ana Luiza Almeida, Noemi Sagaz, Lucia Fernandez, Júlia Zonta e Suellen Sagas.</p>
+                        <p>Administração, Marketing, Análise e Desenvolvimento de Sistemas e Gestão de Recursos Humanos.</p>
+                    </details>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <span>madre<span class="dot">.</span></span>
+            <p>Rota Gastronômica da Madre Benvenuta<br>CESUTECH UNICESUSC · 2026/2</p>
+            <a href="#inicio">Voltar ao início ↑</a>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
